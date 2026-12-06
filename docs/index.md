@@ -24,13 +24,10 @@ Rather than treating the entire mesh in the same way, ScanReady uses an adaptive
 
 See the Arch of Trajan go from a 3D scan of about one million polygons to an optimized 20,000-polygon model.
 
-<details>
-  <summary>Play the promo</summary>
-  <div class="sr-video">
-    <iframe src="https://www.youtube.com/embed/ay4fMz4v5h4?cc_lang_pref=en" title="ScanReady in action" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
-  </div>
-  <p><a href="https://youtu.be/ay4fMz4v5h4">Watch on YouTube</a></p>
-</details>
+<div class="sr-video">
+  <iframe src="https://www.youtube.com/embed/ay4fMz4v5h4?cc_lang_pref=en" title="ScanReady in action" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/ay4fMz4v5h4">Watch on YouTube</a></p>
 
 ---
 
