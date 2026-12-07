@@ -205,7 +205,7 @@ The **AO Mix** material control is available in **Advanced > Bake Settings > Occ
 
 ---
 
-<p align="center"><img src="../img/step3-bake-maps.jpg" alt="Base Color, Normal, Roughness and Occlusion maps generated on the new UV atlas" style="max-width:1100px;width:100%;" loading="lazy" decoding="async"></p>
+<p align="center"><img src="../img/scanready-arch-baked-texture-maps.webp" alt="Optimized Arch of Trajan and three 1024 × 1024 baked maps: Base Color, Normal Map, and Ambient Occlusion" style="max-width:1100px;width:100%;" loading="lazy" decoding="async"></p>
 
 ---
 
