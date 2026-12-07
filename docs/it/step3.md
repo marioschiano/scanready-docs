@@ -224,7 +224,7 @@ Il controllo materiale **AO Mix** è disponibile in **Advanced > Bake Settings >
 ---
 
 <p align="center">
-  <img src="../../img/scanready-arch-baked-texture-maps.webp" alt="Arco di Traiano ottimizzato e tre mappe del bake a 1024 × 1024: Base Color, Normal Map e AO" style="max-width:1100px;width:100%;" loading="lazy" decoding="async">
+  <img src="../../img/scanready-arch-baked-texture-maps-8k.webp" alt="Arco di Traiano ottimizzato e anteprime ridotte delle mappe bake a 8192 × 8192: Base Color, Normal Map e AO" style="max-width:1100px;width:100%;" loading="lazy" decoding="async">
 </p>
 
 
