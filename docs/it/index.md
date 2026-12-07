@@ -27,7 +27,6 @@ Guarda l’Arco di Traiano passare da una scansione 3D di circa un milione di po
 <div class="sr-video">
   <iframe src="https://www.youtube.com/embed/ay4fMz4v5h4?cc_lang_pref=it" title="ScanReady in azione" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
-<p><a href="https://youtu.be/ay4fMz4v5h4">Guarda su YouTube</a></p>
 
 ---
 
