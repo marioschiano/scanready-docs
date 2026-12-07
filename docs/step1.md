@@ -48,6 +48,11 @@ The same model can be displayed with its normal material or in **Show Adaptive R
 <p align="center" style="font-size:0.9em; margin-top:10px;"><strong>Blue:</strong> preserved detail. <strong>Red:</strong> greater polygon reduction.</p>
 <p align="center"><strong>Move the slider to compare the scan and the distribution of adaptive weights.</strong></p>
 
+<figure style="max-width: 850px; margin: 1.5em auto;">
+  <img loading="lazy" decoding="async" src="../img/adaptive-weights-wipe.gif" width="1120" height="560" alt="Animated comparison of the original Arch of Trajan scan and its adaptive weights map.">
+  <figcaption>The wipe reveals the adaptive weights: blue protects detail, red allows more reduction.</figcaption>
+</figure>
+
 ### Geometry Comparison
 
 <div class="sr-uv-compare" data-uv-compare>

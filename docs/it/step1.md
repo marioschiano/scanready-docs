@@ -51,6 +51,11 @@ Lo stesso modello può essere visualizzato con il materiale normale oppure con l
 
 <p align="center"><strong>Sposta il cursore per confrontare la scansione e la distribuzione dei pesi adattivi.</strong></p>
 
+<figure style="max-width: 850px; margin: 1.5em auto;">
+  <img loading="lazy" decoding="async" src="../../img/adaptive-weights-wipe.gif" width="1120" height="560" alt="Confronto animato tra la scansione originale dell’Arco di Traiano e la mappa dei pesi adattivi.">
+  <figcaption>La tendina rivela i pesi adattivi: il blu protegge i dettagli, il rosso indica una maggiore riduzione.</figcaption>
+</figure>
+
 ### Confronto della geometria
 
 <div class="sr-uv-compare" data-uv-compare>
