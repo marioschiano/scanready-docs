@@ -205,7 +205,7 @@ The **AO Mix** material control is available in **Advanced > Bake Settings > Occ
 
 ---
 
-<p align="center"><img src="../img/scanready-arch-baked-texture-maps-8k.webp" alt="Optimized Arch of Trajan and reduced previews of 8192 × 8192 baked maps: Base Color, Normal Map, and Ambient Occlusion" style="max-width:1100px;width:100%;" loading="lazy" decoding="async"></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../img/scanready-arch-baked-texture-maps-8k.webp"><img src="../img/scanready-arch-bake-animation.webp" alt="Arch of Trajan: Diffuse, Normal Map, and Ambient Occlusion compared." style="max-width:1100px;width:100%;height:auto;" loading="lazy" decoding="async"></picture><br><em>Arch of Trajan baked at 8192 × 8192.</em></p>
 
 ---
 
