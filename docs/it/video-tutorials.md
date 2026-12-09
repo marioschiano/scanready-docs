@@ -48,7 +48,7 @@ Guida passo passo per controllare separatamente Step 1, Step 2 e Step 3.
 
 ## 4. Adaptive Reduce vs Blender Decimate
 
-Un confronto sulla stessa scansione per vedere dove Adaptive Reduce e Blender Decimate mantengono i dettagli quando riducono i poligoni.
+Stessa scansione, stesso numero di poligoni: scopri come Adaptive Reduce conserva i dettagli dove servono, a confronto con Blender Decimate.
 
 <div class="sr-video">
   <div class="sr-video-placeholder">
