@@ -73,7 +73,7 @@ ScanReady aiuta a passare da una scansione pesante a un asset più leggero, pule
 Ottimizzato per workflow in tempo reale senza sprecare poligoni inutilmente.
 
 <p align="center">
-  <img src="../img/one_click_before_after.jpg" alt="Confronto prima e dopo di una scansione ottimizzata con ScanReady" style="max-width:820px;width:100%;">
+  <img src="../img/scanready-before-after-high-then-low.gif" alt="Confronto animato dell'Arco di Traiano: wireframe originale, scansione originale con texture, wireframe ottimizzato e risultato ScanReady con texture" style="max-width:820px;width:100%;">
 </p>
 
 <p align="center">

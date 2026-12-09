@@ -73,7 +73,7 @@ ScanReady helps turn a heavy scan into a lighter asset by cleaning mesh imperfec
 Optimized for realtime workflows without unnecessarily wasting polygons.
 
 <p align="center">
-  <img src="img/one_click_before_after.jpg" alt="Before and after comparison of a scan optimized with ScanReady" style="max-width:820px;width:100%;">
+  <img src="img/scanready-before-after-high-then-low.gif" alt="Animated comparison of the Arch of Trajan: original wireframe, original textured scan, optimized wireframe, and textured ScanReady result" style="max-width:820px;width:100%;">
 </p>
 
 <p align="center">
