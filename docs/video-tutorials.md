@@ -5,7 +5,7 @@ This page brings together ScanReady video tutorials in the recommended order for
 You can find ScanReady video tutorials here. For more content, visit the [YouTube channel](https://www.youtube.com/@marioschiano3d).
 
 !!! tip "Recommended order"
-    The order follows a new user's journey: installation, One Click Bake, manual workflow, Advanced and troubleshooting.
+    The order follows a new user's journey: installation, One Click Bake, manual workflow, comparison with Blender Decimate, and bake troubleshooting.
 
 ---
 
@@ -41,14 +41,14 @@ A step-by-step guide to controlling Step 1, Step 2 and Step 3 separately.
 
 ---
 
-## 4. Adaptive Reduce and Advanced
+## 4. Adaptive Reduce vs Blender Decimate
 
-How to read Adaptive Reduce weights, choose presets, protect important edges and adjust advanced settings.
+A side-by-side comparison on the same scan to show where Adaptive Reduce and Blender Decimate preserve detail when reducing polygons.
 
 <div class="sr-video">
   <div class="sr-video-placeholder">
     <div>
-      <strong>Adaptive Reduce / Advanced video</strong>
+      <strong>Adaptive Reduce vs Blender Decimate</strong>
       <span>Video in preparation.</span>
     </div>
   </div>
