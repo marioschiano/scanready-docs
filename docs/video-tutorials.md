@@ -43,7 +43,7 @@ A step-by-step guide to controlling Step 1, Step 2 and Step 3 separately.
 
 ## 4. Adaptive Reduce vs Blender Decimate
 
-A side-by-side comparison on the same scan to show where Adaptive Reduce and Blender Decimate preserve detail when reducing polygons.
+Same scan, same polygon count: see how Adaptive Reduce preserves detail where it matters compared with Blender Decimate.
 
 <div class="sr-video">
   <div class="sr-video-placeholder">
