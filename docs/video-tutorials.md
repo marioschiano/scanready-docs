@@ -27,8 +27,6 @@ The complete workflow for turning a high-poly scan into an optimized asset with 
   <iframe src="https://www.youtube.com/embed/hRJgsZgXpZ4" title="ScanReady One Click Bake - Optimize a 3D Scan in Blender" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-<p><a href="https://www.youtube.com/watch?v=hRJgsZgXpZ4" target="_blank" rel="noopener">Watch the One Click Bake video on YouTube</a></p>
-
 ---
 
 ## 3. Manual Workflow
